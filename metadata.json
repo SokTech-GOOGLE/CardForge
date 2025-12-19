@@ -1,0 +1,8 @@
+
+{
+  "name": "CardForge AI",
+  "description": "A premium card generation platform powered by Gemini AI for creating bank cards, gift cards, coupons, and virtual digital assets with professional design aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
